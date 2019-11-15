@@ -1,7 +1,8 @@
 # Introduction
 * Who we are
 * Why to be concerned
-# Get started
+# Getting started
+* Overview
 * Prequesites
 * Installing Bootloader
 * Installing OS
