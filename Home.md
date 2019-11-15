@@ -1,1 +1,1 @@
-Welcome to the howto wiki!
+Welcome to the howto e.g. guide to modify your phone to suit your security and privacy needs. We guide you through the process of replacing your stock OS and finding alternatives for your favorite apps and services.
