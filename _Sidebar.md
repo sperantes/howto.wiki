@@ -1,5 +1,5 @@
 # Introduction
-* Who we are
+* [Who we are](https://github.com/sperantes/howto/wiki/Who-we-are)
 * Why to be concerned
 # Getting started
 * Overview
