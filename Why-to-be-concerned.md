@@ -1,0 +1,1 @@
+Todays privacy values, problem with closed source software, gigantic corporations, freedom of press, danger for individuals
