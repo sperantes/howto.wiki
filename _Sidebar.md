@@ -3,7 +3,7 @@
 * Why to be concerned
 # Getting started
 * Overview
-* Prequesites
+* [Prequesites](https://github.com/sperantes/howto/wiki/Prequesites)
 * Installing Bootloader
 * Installing OS
 * Setting up services
