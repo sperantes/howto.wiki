@@ -11,4 +11,5 @@ Before we are getting serious you need to prepare yourself. That means:
 
 For FreeBSD you can simply install ADB and Fastboot by the following commands:
 > pkg install android-tools-adb
+
 > pkg install android-tools-fastboot
