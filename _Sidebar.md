@@ -4,7 +4,7 @@
 # Getting started
 * Overview
 * [Prequesites](https://github.com/sperantes/howto/wiki/Prequesites)
-* Installing Bootloader
+* [Installing Bootloader](https://github.com/sperantes/howto/wiki/Bootloader)
 * Installing OS
 * Setting up services
 * Installing Apps
